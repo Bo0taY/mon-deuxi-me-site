@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moins. — Un manifeste typographique</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,900;1,400;1,900&family=Barlow+Condensed:wght@100;300;700&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a class="nav-logo" href="#intro">Moins.</a>
+    <div class="nav-links">
+      <a href="#principe" class="nav-link" data-section="principe">Principe</a>
+      <a href="#typographie" class="nav-link" data-section="typographie">Typographie</a>
+      <a href="#espace" class="nav-link" data-section="espace">Espace</a>
+      <a href="#lisibilite" class="nav-link" data-section="lisibilite">Lisibilité</a>
+      <a href="#manifeste" class="nav-link" data-section="manifeste">Manifeste</a>
+    </div>
+    <div class="nav-index" id="navIndex">01</div>
+  </nav>
+
+  <!-- 01 INTRO -->
+  <section class="section s-intro" id="intro" data-index="00">
+    <div class="intro-content">
+      <p class="intro-pre">Une démonstration</p>
+      <h1 class="intro-title">
+        <span class="word" data-delay="0">Moins</span>
+        <span class="word italic" data-delay="1">est</span>
+        <span class="word" data-delay="2">plus.</span>
+      </h1>
+      <p class="intro-sub">L'interface la plus efficace n'a pas besoin de couleur,<br>de décoration, ni d'ornement.<br>Elle n'a besoin que d'une chose —</p>
+      <p class="intro-reveal" id="introReveal">de clarté.</p>
+    </div>
+    <div class="scroll-cue">
+      <span class="scroll-line"></span>
+      <span class="scroll-label">défiler</span>
+    </div>
+  </section>
+
+  <!-- 02 PRINCIPE -->
+  <section class="section s-principe" id="principe" data-index="01">
+    <div class="section-num">01</div>
+    <div class="principe-grid">
+      <div class="principe-left">
+        <h2 class="s-title">Le<br><em>principe</em><br>du vide.</h2>
+      </div>
+      <div class="principe-right">
+        <p class="body-lg">L'espace blanc n'est pas une absence. C'est une présence active — il donne du poids à ce qui reste.</p>
+        <p class="body-sm">Une interface encombrée force l'œil à choisir. Une interface vide guide sans effort. Le minimalisme n'est pas une esthétique — c'est une décision fonctionnelle.</p>
+        <div class="principe-stat">
+          <span class="stat-num">80%</span>
+          <span class="stat-label">des éléments visuels d'une interface<br>ne contribuent pas à sa lisibilité.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 TYPOGRAPHIE -->
+  <section class="section s-typo" id="typographie" data-index="02">
+    <div class="section-num">02</div>
+    <h2 class="s-title centered">Typographie.</h2>
+    <div class="typo-showcase">
+
+      <div class="typo-row typo-serif">
+        <span class="typo-label">Serif — Playfair Display</span>
+        <p class="typo-specimen serif-specimen">Aa Bb Cc</p>
+        <p class="typo-usage">Titres, emphase, hiérarchie haute</p>
+      </div>
+
+      <div class="typo-row typo-condensed">
+        <span class="typo-label">Condensed — Barlow Condensed</span>
+        <p class="typo-specimen condensed-specimen">STRUCTURE DENSITÉ</p>
+        <p class="typo-usage">Labels, navigation, données</p>
+      </div>
+
+      <div class="typo-row typo-mono">
+        <span class="typo-label">Mono — DM Mono</span>
+        <p class="typo-specimen mono-specimen">function clarity() {}</p>
+        <p class="typo-usage">Code, métadonnées, références</p>
+      </div>
+
+      <div class="typo-contrast">
+        <p class="contrast-line">
+          <span class="c-thin">légèreté</span>
+          <span class="c-heavy">DENSITÉ</span>
+          <span class="c-italic">mouvement</span>
+          <span class="c-mono">précision</span>
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 04 ESPACE -->
+  <section class="section s-espace" id="espace" data-index="03">
+    <div class="section-num">03</div>
+    <div class="espace-content">
+      <h2 class="s-title">L'espace<br>comme<br><em>grammaire.</em></h2>
+      <div class="espace-demo">
+        <div class="espace-bad">
+          <p class="demo-label">Sans espace</p>
+          <div class="demo-block bad">
+            <p>Titre</p><p>Sous-titre immédiat</p><p>Corps de texte qui suit sans respiration et continue ainsi de suite sans aucun espace pour que l'œil puisse se reposer entre les éléments.</p><button>Action</button>
+          </div>
+        </div>
+        <div class="espace-vs">vs</div>
+        <div class="espace-good">
+          <p class="demo-label">Avec espace</p>
+          <div class="demo-block good">
+            <p class="g-title">Titre</p>
+            <p class="g-sub">Sous-titre</p>
+            <p class="g-body">Corps de texte avec de l'espace pour respirer entre chaque élément.</p>
+            <button class="g-btn">Action</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 LISIBILITE -->
+  <section class="section s-lisib" id="lisibilite" data-index="04">
+    <div class="section-num">04</div>
+    <h2 class="s-title centered">Lisibilité.</h2>
+    <div class="lisib-grid">
+
+      <div class="lisib-item">
+        <span class="lisib-num">16px</span>
+        <p class="lisib-desc">taille minimale pour le corps de texte sur écran</p>
+      </div>
+
+      <div class="lisib-item">
+        <span class="lisib-num">65ch</span>
+        <p class="lisib-desc">largeur idéale d'une colonne de texte</p>
+      </div>
+
+      <div class="lisib-item">
+        <span class="lisib-num">1.6</span>
+        <p class="lisib-desc">interligne optimal pour la lecture longue</p>
+      </div>
+
+      <div class="lisib-item">
+        <span class="lisib-num">7:1</span>
+        <p class="lisib-desc">ratio de contraste WCAG AAA — non négociable</p>
+      </div>
+
+      <div class="lisib-rule">
+        <p class="rule-text">Une interface lisible n'est pas une interface jolie.<br>C'est une interface <em>respectueuse.</em></p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 06 MANIFESTE -->
+  <section class="section s-manifeste" id="manifeste" data-index="05">
+    <div class="section-num">05</div>
+    <div class="manifeste-content">
+      <h2 class="manifeste-title">
+        <span class="m-line" data-delay="0">Supprimer</span>
+        <span class="m-line italic" data-delay="1">jusqu'à</span>
+        <span class="m-line" data-delay="2">l'évidence.</span>
+      </h2>
+      <div class="manifeste-body">
+        <p>Retirez tout ce qui peut être retiré. Si l'interface fonctionne encore — continuez.</p>
+        <p>Ce qui reste après cette opération n'est pas un résidu. C'est l'essentiel.</p>
+        <p class="manifeste-end">Ce site est sa propre démonstration.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span class="footer-left">Moins. — 2026</span>
+    <span class="footer-mid">Interface minimaliste & typographie</span>
+    <span class="footer-right">fait avec HTML · CSS · JS</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
